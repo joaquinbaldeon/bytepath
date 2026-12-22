@@ -6,7 +6,30 @@ BytePath es una plataforma educativa en español para aprender programación com
 
 Lecciones cortas, quizzes y desafíos de código que se corrigen en el servidor con casos de prueba ocultos, como en un juez de verdad.
 
-> **Estado:** en desarrollo activo, hecho por un equipo de estudiantes. Hay partes que todavía no existen (ver [Estado y roadmap](#estado-y-roadmap)).
+> **Estado:** en pausa, hecho por un equipo de estudiantes. Hay partes que todavía no existen (ver [Estado y roadmap](#estado-y-roadmap)).
+
+## Reconocimiento
+
+- 1.er puesto — Feria de Emprendimiento
+- BytePath obtuvo el primer puesto en la feria de emprendimiento de nuestro colegio, donde presentamos la propuesta como una solución educativa basada en tecnología.
+- El reconocimiento representó la culminación de un proceso de ideación, diseño y desarrollo de un producto funcional, llevado a cabo por un equipo de estudiantes.
+- Más allá del resultado, el proyecto permitió convertir una idea educativa en una plataforma real, con una arquitectura de software, funcionalidades implementadas y una propuesta de crecimiento.
+
+## Desarrollo e ingeniería
+
+- BytePath fue construido utilizando tecnologías modernas del ecosistema web. Durante su desarrollo también utilizamos Claude Code, de Anthropic, como herramienta de asistencia para programación.
+- La IA tuvo una participación importante en la implementación del software, apoyando tareas de generación y modificación de código, desarrollo de funcionalidades y resolución de problemas técnicos.
+- El uso de estas herramientas formó parte de nuestro proceso de desarrollo, junto con la definición de objetivos, decisiones de producto, integración de componentes y validación del funcionamiento.
+- El proyecto representa una experiencia de desarrollo asistido por IA: utilizar herramientas de programación modernas para materializar una idea y construir un producto de software funcional.
+
+## Qué demuestra el proyecto
+
+- Desarrollo full-stack: construcción de una aplicación con frontend, lógica de servidor y persistencia de datos.
+- Diseño de sistemas: separación de responsabilidades entre cliente, servidor y base de datos.
+- Seguridad: autenticación, políticas RLS, validaciones del lado del servidor y protección de casos de prueba.
+- Integración de servicios: conexión con Supabase y Judge0.
+- Experiencia de usuario: diseño adaptable, navegación interactiva y sistemas de progresión.
+- Desarrollo asistido por IA: integración de Claude Code en un flujo de trabajo de ingeniería de software.
 
 ## Qué tiene hoy
 
@@ -140,10 +163,8 @@ docs/               guía de setup, despliegue y seguridad
 ¡Las contribuciones son bienvenidas! Lee [CONTRIBUTING.md](CONTRIBUTING.md) y el [Código de Conducta](CODE_OF_CONDUCT.md). Para reportar una vulnerabilidad, **no abras un issue público**: sigue [SECURITY.md](SECURITY.md).
 
 ## Estado y roadmap
-
-BytePath entra en un período de pausa (hiatus). El proyecto nació con la idea de enseñar programación desde sus fundamentos hasta la primera olimpiada, haciendo la programación competitiva más accesible para quienes empiezan desde cero.
-
-Aunque el desarrollo activo queda pausado por ahora, el repositorio permanece público y abierto a la comunidad.
+- **En pausa — Repositorio público y abierto a contribuciones.**
+- El desarrollo activo de BytePath se encuentra temporalmente detenido. Las secciones Problemas y Competición todavía no están implementadas.
 
 ## Ideas para el futuro
 
